@@ -1,0 +1,115 @@
+:root {
+  --brand: #ff3b5c;
+  --bg: #f6f7f9;
+  --text: #1f2329;
+  --sub: #646a73;
+  --muted: #8f959e;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.page {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 56px 20px 32px;
+}
+
+.hero-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 44px 32px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(31, 35, 41, 0.05);
+}
+
+.avatar {
+  border-radius: 26px;
+  box-shadow: 0 10px 24px rgba(255, 59, 92, 0.22);
+}
+
+h1 { margin: 18px 0 10px; font-size: 32px; }
+.brand-en { color: var(--brand); font-size: 22px; font-weight: 500; margin-left: 6px; }
+.tagline { color: var(--sub); margin: 0 auto 26px; max-width: 540px; text-wrap: balance; }
+
+.cta {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff4d6d, #e8264a);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 13px 34px;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(255, 59, 92, 0.24);
+}
+
+.cta:hover { opacity: 0.92; }
+.sub-note { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.info-grid article {
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px 24px;
+}
+
+.info-grid h2 { margin: 0 0 8px; font-size: 18px; }
+.info-grid p { margin: 0; color: var(--sub); font-size: 14px; }
+
+.content-block {
+  background: #fff;
+  border-radius: 18px;
+  padding: 26px 28px;
+  margin-top: 20px;
+}
+.content-block h2 { margin: 0 0 14px; font-size: 20px; }
+.steps { margin: 0; padding-left: 22px; color: var(--sub); font-size: 15px; }
+.steps li { margin-bottom: 10px; }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.feature-grid h3 { margin: 0 0 6px; font-size: 16px; }
+.feature-grid p, .faq p { margin: 0 0 12px; color: var(--sub); font-size: 14px; }
+.faq h3 { margin: 14px 0 4px; font-size: 16px; }
+.faq h3:first-child { margin-top: 0; }
+code { background: #f2f3f5; padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+a { color: #3b6ee0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.legal-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 36px;
+}
+.legal-card h1 { margin-top: 12px; font-size: 28px; }
+.legal-card h2 { margin-top: 24px; font-size: 19px; }
+.legal-card p { color: var(--sub); font-size: 15px; }
+.updated { color: var(--muted); font-size: 13px; }
+.back { font-size: 14px; }
+
+.ad-slot { margin-top: 20px; text-align: center; }
+.ad-slot:empty, .ad-slot:not(:has(ins[data-ad-status="filled"])) { min-height: 0; }
+
+footer { text-align: center; margin-top: 28px; color: var(--muted); font-size: 13px; }
+footer a { color: var(--sub); }
+
+@media (max-width: 620px) {
+  .feature-grid { grid-template-columns: 1fr; }
+  .legal-card { padding: 24px 20px; }
+}
+
+@media (max-width: 620px) {
+  .page { padding-top: 28px; }
+  .hero-card { padding: 32px 20px; }
+  h1 { font-size: 26px; }
+  .brand-en { display: block; margin: 4px 0 0; }
+  .info-grid { grid-template-columns: 1fr; }
+}

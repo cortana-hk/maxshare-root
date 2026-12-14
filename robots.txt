@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxshare.co.uk/sitemap.xml
